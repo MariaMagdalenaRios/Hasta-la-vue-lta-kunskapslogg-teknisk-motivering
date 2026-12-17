@@ -35,4 +35,4 @@ If 3 out of 10 blocked pull requests in one quarter turned out to be false alarm
 
 ## Underskrift
 
-<Maria Magdalena Rios>, <26-12-16>
+Maria Magdalena Rios, <26-12-16>
